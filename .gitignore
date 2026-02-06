@@ -1,0 +1,34 @@
+# Binaries
+zigbee-log-parser
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary
+*.test
+
+# Output coverage
+*.out
+
+# Dependency directories
+vendor/
+
+# Go workspace file
+go.work
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Example and test files
+example.log
+*.log
+logs/
+bin/
+*.log
+*.logs
